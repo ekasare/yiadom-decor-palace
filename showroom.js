@@ -32,7 +32,7 @@ const SHOWROOM_PICKS = ["YDP-013", "YDGV-001A", "YBPF-004", "YDP-005", "YDGV-010
     view.className = "showroom-view"; view.setAttribute("role", "dialog"); view.setAttribute("aria-label", "3D showroom"); view.hidden = true;
     view.innerHTML = `
       <div class="sv__stage" id="svStage"></div>
-      <header class="sv__top"><div><strong>3D Showroom</strong><span>Grand Opening picks</span></div><button class="sv__x" type="button" id="svClose" aria-label="Close showroom">×</button></header>
+      <header class="sv__top"><div><strong>3D Showroom</strong><span>Our picks</span></div><button class="sv__x" type="button" id="svClose" aria-label="Close showroom">×</button></header>
       <p class="sv__hint" id="svHint">Drag to look around · tap a piece to see it</p>
       <div class="sv__loading" id="svLoading">Opening the showroom…</div>
       <nav class="sv__nav" aria-label="Move between pieces">

@@ -8,20 +8,6 @@ const GRAND_OPENING = "2026-11-29T12:00:00Z";
 
 const PAGE = 12;
 
-// Black Friday week banner line (Ghana time = GMT): shows only from the first day to the last day.
-const PROMO = { from: "2026-11-29", to: "2026-12-05" };
-{
-  const d = new Date().toISOString().slice(0, 10);
-  if (d >= PROMO.from && d <= PROMO.to) document.querySelectorAll("[data-promo]").forEach(e => e.hidden = false);
-  // The big banner shows from now (as "Starts Sunday") until the last day.
-  const bf = document.querySelector("[data-bf]");
-  if (bf && d <= PROMO.to) {
-    bf.hidden = false;
-    const st = bf.querySelector("[data-bf-status]");
-    if (d >= PROMO.from) st.textContent = d === PROMO.to ? "Last day — ends today!" : "On now · Ends Saturday 5 December";
-  }
-}
-
 /* ============================================================ */
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -51,7 +37,7 @@ links.addEventListener("click", (e) => {
   function tick() {
     let diff = target - Date.now();
     if (diff <= 0) {
-      box.innerHTML = `<div class="countdown__note">✦ <strong>We are now OPEN!</strong> Come and visit us in Kumasi — Merry Christmas from the Palace 🎄</div>`;
+      box.innerHTML = `<div class="countdown__note">✦ <strong>Christmas decor and gift sets</strong> now in store. Merry Christmas from all of us 🎄</div>`;
       return;
     }
     box.innerHTML = units.map(([label, ms]) => {

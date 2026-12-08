@@ -38,7 +38,7 @@
         <textarea id="chatInput" rows="1" maxlength="800" placeholder="Ask about plants, vases, prices…" aria-label="Your question"></textarea>
         <button class="chat__send" type="submit" aria-label="Send">➤</button>
       </form>
-      <p class="chat__fine">Automated assistant — it can make mistakes. For orders and anything urgent, <a href="https://wa.me/233275957777" target="_blank" rel="noopener">WhatsApp 027 595 7777</a>.</p>`;
+      <p class="chat__fine">Automated assistant. It can make mistakes. For orders and anything urgent, <a href="https://wa.me/233275957777" target="_blank" rel="noopener">WhatsApp 027 595 7777</a>.</p>`;
     document.body.append(btn, panel);
     btn.addEventListener("click", () => (panel.hidden ? openChat() : closeChat()));
     el("#chatClose").addEventListener("click", closeChat);
@@ -76,7 +76,7 @@
 
   function render() {
     const body = el("#chatBody"); if (!body) return;
-    let h = `<div class="chat__msg chat__msg--bot">Hello! I'm the Yiadom Decor Palace assistant. Tell me about your space and I'll suggest plants, vases or flowers — or ask about prices and ordering.</div>`;
+    let h = `<div class="chat__msg chat__msg--bot">Hello! I'm the Yiadom Decor Palace assistant. Tell me about your space and I'll suggest plants, vases or flowers. You can also ask about prices and ordering.</div>`;
     if (!log.length) h += `<div class="chat__starters">${STARTERS.map(s => `<button type="button" data-ask="${esc(s)}">${esc(s)}</button>`).join("")}</div>`;
     for (const m of log) {
       if (m.role === "user") h += `<div class="chat__msg chat__msg--me">${esc(m.text)}</div>`;

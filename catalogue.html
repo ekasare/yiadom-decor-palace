@@ -149,14 +149,14 @@
     // Sections follow the till's category list (Setup → Product categories); empty categories are skipped.
     let ORDER = [];
     const SUB = {
-      plants: "Lifelike greenery — no watering, no wilting",
+      plants: "Artificial plants and trees: no watering, no wilting",
       pots: "Designer pots for interior & exterior",
       vases: "Floor vases & art glass centrepieces",
       fragrance: "Reed diffusers & aroma gift sets",
-      floral: "Yiadom Floral — single stems for arrangements, priced per stem",
+      floral: "Yiadom Floral: single stems for arrangements, priced per stem",
       potted: "Ready-made mini arrangements in decorative pots",
       globes: "Desk and floor globes, some with built-in lights",
-      nananom: "Nananom Agudie — glass fruit and sweet bowls on decorative stands",
+      nananom: "Nananom Agudie: glass fruit and sweet bowls on decorative stands",
       "wall-frames": "LED wall frames and statement art for living rooms, hallways and salons",
       other: "More pieces for your home and business",
       christmas: "Festive favourites & gift ideas",
@@ -207,7 +207,7 @@
           </div>
           <div>
             <h1>Product <em>Catalogue</em></h1>
-            <p class="cover__script">Grand Opening &amp; Christmas 2026</p>
+            <p class="cover__script">Christmas 2026</p>
           </div>
           <div class="cover__collage">
             <img src="images/img_1810.jpg" alt="">
@@ -217,7 +217,7 @@
           <div class="cover__contact">
             <strong>WhatsApp</strong> 027 595 7777 &nbsp;·&nbsp; <strong>Call</strong> +1 347 344 3294<br>
             <strong>Visit</strong> Buokrom | Ahenema Kokoben, Kumasi, Ghana<br>
-            <strong>Follow</strong> @yiadomdecorpalace — TikTok · Instagram · Facebook
+            <strong>Follow</strong> @yiadomdecorpalace on TikTok, Instagram and Facebook
           </div>
         </div>
         ${foot()}
@@ -231,7 +231,7 @@
     const xmasList = PRODUCTS.filter((p) => p.xmas && !p.soldOut).slice(0, PER_PAGE);
     let html = cover;
     html += section("christmas", "Christmas <em>Picks</em>", xmasList, "xmas-page",
-      "Our favourite pieces to dress your home, church or office for the festive season — and beautiful gifts for the people you love. Ask us about bulk and corporate gift orders.");
+      "Our picks for decorating your home, church or office this Christmas, plus gifts. Ask us about bulk and business gift orders.");
     ORDER.forEach((cat) => html += section(cat, esc(CAT_LABEL[cat] || cat).replace("&amp;", "<em>&amp;</em>"), PRODUCTS.filter((p) => p.cat === cat && !p.soldOut)));
 
     html += `
@@ -240,9 +240,9 @@
           <p style="font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 4mm">How to order</p>
           <h2>Seen something <em>you love?</em></h2>
           <ol class="steps">
-            <li><div><strong>Note the item code</strong> — e.g. YDP-012 — shown on every product.</div></li>
+            <li><div><strong>Note the item code</strong> shown on every product, for example YDP-012.</div></li>
             <li><div><strong>Send it to us on WhatsApp</strong> at 027 595 7777. We’ll confirm availability and arrange payment.</div></li>
-            <li><div><strong>Pick up or arrange delivery</strong> — visit the Palace in Kumasi, or ask us about delivery to your home or business.</div></li>
+            <li><div><strong>Pick up or arrange delivery.</strong> Collect from our shop in Kumasi, or ask us about delivery to your home or business.</div></li>
             <li><div><strong>Need ideas?</strong> Send a photo of your space and we’ll suggest pieces that fit — interior or exterior.</div></li>
           </ol>
           <div class="contact-box">
@@ -252,7 +252,7 @@
             <div><b>Follow</b>@yiadomdecorpalace<br>TikTok · Instagram · Facebook</div>
           </div>
           <p class="order__sign">Let’s grow together ♡</p>
-          <p style="font-size:.78rem;color:rgba(250,246,238,.6);margin:3mm 0 0">Products shown are a selection of our range — new stock arrives regularly. Prices in Ghana cedis (GH₵) and subject to availability.</p>
+          <p style="font-size:.78rem;color:rgba(250,246,238,.6);margin:3mm 0 0">Products shown are a selection of our range. New stock arrives regularly. Prices in Ghana cedis (GH₵) and subject to availability.</p>
         </div>
         ${foot()}
       </section>`;

@@ -501,16 +501,3 @@ p { margin: 0 0 1em; }
   .sv__card img { aspect-ratio: 3 / 4; }
   .sv__card h3 { font-size: 1.2rem; padding-right: 30px; }
 }
-
-/* Black Friday banner */
-.bf { background: radial-gradient(120% 140% at 15% 0%, #1a1a1a 0%, #050505 70%); color: #fbf3dc; border-bottom: 3px solid var(--gold); text-align: center; padding: clamp(1.6rem, 4vw, 2.6rem) 16px; position: relative; overflow: hidden; }
-.bf[hidden] { display: none; }
-.bf::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 120% at 85% 100%, rgba(212,175,95,.22), transparent 60%); pointer-events: none; }
-.bf__inner { position: relative; max-width: 760px; margin-inline: auto; }
-.bf__tag { display: inline-block; margin: 0 0 .8rem; padding: .35rem .9rem; border: 1px solid rgba(212,175,95,.55); border-radius: 999px; color: #f1d68e; font: 500 .75rem/1.2 var(--sans); letter-spacing: .2em; text-transform: uppercase; }
-.bf__title { font-size: clamp(2rem, 6vw, 3.6rem); margin: 0; color: #fbf3dc; text-transform: uppercase; letter-spacing: .06em; }
-.bf__offer { margin: .3rem 0 .6rem; font-family: var(--serif); line-height: 1; }
-.bf__offer strong { font-size: clamp(3rem, 10vw, 5.8rem); background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .05em; }
-.bf__offer span { display: block; font: 500 clamp(1rem, 2.6vw, 1.3rem)/1.2 var(--sans); letter-spacing: .3em; text-transform: uppercase; color: #f1d68e; margin-top: .2rem; }
-.bf__when { margin: 0 0 1.2rem; color: rgba(251,243,220,.85); font-size: .95rem; }
-.bf__btn { background: var(--gold-grad); color: #050505; }

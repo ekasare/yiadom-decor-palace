@@ -179,7 +179,7 @@
       done(d, form, d.payError);
     } catch {
       sending = false; btn.disabled = false; btn.textContent = "Place order";
-      say("No connection. Check your internet and press Place order again — it won't be sent twice.");
+      say("No connection. Check your internet and press Place order again. It won't be sent twice.");
     }
   }
   function orderText(no, lines, total, extra, form, store) {
