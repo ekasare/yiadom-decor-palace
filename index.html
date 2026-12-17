@@ -24,9 +24,13 @@
   <div class="announce">
     <div class="announce__track">
       <span>✦ Open now at Buokrom and Ahenema Kokoben, Kumasi</span>
+      <span data-xmas hidden>✦ Merry Christmas from all of us at Yiadom Decor Palace</span>
+      <span data-promo hidden>✦ Christmas Sale: 10% off everything, 18–26 December</span>
       <span>✦ Christmas decor and gift sets now in store</span>
       <span>✦ Order on WhatsApp: 027 595 7777</span>
       <span>✦ Open now at Buokrom and Ahenema Kokoben, Kumasi</span>
+      <span data-xmas hidden>✦ Merry Christmas from all of us at Yiadom Decor Palace</span>
+      <span data-promo hidden>✦ Christmas Sale: 10% off everything, 18–26 December</span>
       <span>✦ Christmas decor and gift sets now in store</span>
       <span>✦ Order on WhatsApp: 027 595 7777</span>
     </div>
@@ -61,6 +65,20 @@
   </header>
 
   <main>
+    <!-- CHRISTMAS banner: shown by script.js until PROMO.to, then hides by itself -->
+    <section class="xm" id="christmas" data-xm hidden aria-label="Merry Christmas and Christmas sale">
+      <div class="xm__snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="xm__inner">
+        <p class="xm__greet">Merry Christmas</p>
+        <p class="xm__wish">Thank you for shopping with us this year. From all of us at Yiadom Decor Palace, we wish you and your family a joyful Christmas and a happy New Year.</p>
+        <p class="xm__tag" data-xm-status>Starts Friday 18 December</p>
+        <h2 class="xm__title">Christmas Sale</h2>
+        <p class="xm__offer"><strong>10% OFF</strong> <span>everything</span></p>
+        <p class="xm__when">Friday 18 December – Saturday 26 December · All our stores &amp; online</p>
+        <a class="btn xm__btn" href="#shop">Shop the sale</a>
+      </div>
+    </section>
+
     <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero__glow" aria-hidden="true"></div>

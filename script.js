@@ -8,6 +8,20 @@ const GRAND_OPENING = "2026-11-29T12:00:00Z";
 
 const PAGE = 12;
 
+// Christmas sale (Ghana time = GMT). The banner shows until the last day, then hides by itself.
+const PROMO = { from: "2026-12-18", to: "2026-12-26" };
+{
+  const d = new Date().toISOString().slice(0, 10);
+  if (d <= PROMO.to) document.querySelectorAll("[data-xmas]").forEach(e => e.hidden = false);
+  if (d >= PROMO.from && d <= PROMO.to) document.querySelectorAll("[data-promo]").forEach(e => e.hidden = false);
+  const xm = document.querySelector("[data-xm]");
+  if (xm && d <= PROMO.to) {
+    xm.hidden = false;
+    const st = xm.querySelector("[data-xm-status]");
+    if (d >= PROMO.from) st.textContent = d === PROMO.to ? "Last day — ends today!" : "On now · Ends Saturday 26 December";
+  }
+}
+
 /* ============================================================ */
 
 const $ = (s, el = document) => el.querySelector(s);
